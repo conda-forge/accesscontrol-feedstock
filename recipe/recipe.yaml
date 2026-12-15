@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "7.8"
+  version: "7.9"
 
 package:
   name: accesscontrol
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/a/accesscontrol/accesscontrol-${{ version }}.tar.gz
-  sha256: 0680aa799533468f3ef37b95ad857a986d91a979313487c528362d48407d0a6a
+  sha256: c77980bf71e002a29781fbbb87726456965b281b040abdb8408c5b5f82e852bf
 
 build:
   number: 0
